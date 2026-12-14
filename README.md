@@ -5,6 +5,7 @@ AI-powered Resource Standard Metrics (RSM) style static code analysis for C, C++
 **[⬇ Download for Mac (Apple Silicon)](https://github.com/shomec/rsm-metrics-ai/releases/latest/download/RSM-Metrics-AI-1.0.0-arm64.dmg)** · version 1.0.0 · 1.2 GB · macOS 13 or later
 
 [![Demo: RSM Metrics AI analyzing C, Java, Python and Rust code](RSM-Metrics-AI-Demo.webp)](RSM-Metrics-AI-Demo.mp4)
+
 *The demo plays by itself and has no sound. Waits while the AI is writing are trimmed. For full quality, open [RSM-Metrics-AI-Demo.mp4](RSM-Metrics-AI-Demo.mp4).*
 
 ## What it does
