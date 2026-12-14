@@ -6,7 +6,7 @@ AI-powered Resource Standard Metrics (RSM) style static code analysis for C, C++
 
 [![Demo: RSM Metrics AI analyzing C, Java, Python and Rust code](RSM-Metrics-AI-Demo.webp)](RSM-Metrics-AI-Demo.mp4)
 
-*The demo plays by itself and has no sound. Waits while the AI is writing are trimmed. For full quality, open [RSM-Metrics-AI-Demo.mp4](RSM-Metrics-AI-Demo.mp4).*
+*For full quality of the demo video, open [RSM-Metrics-AI-Demo.mp4](RSM-Metrics-AI-Demo.mp4).*
 
 ## What it does
 
